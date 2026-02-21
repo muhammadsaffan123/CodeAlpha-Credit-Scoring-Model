@@ -1,0 +1,556 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "warnings",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "warnings",
+        "description": "warnings",
+        "detail": "warnings",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.patches",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.patches",
+        "description": "matplotlib.patches",
+        "detail": "matplotlib.patches",
+        "documentation": {}
+    },
+    {
+        "label": "seaborn",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "seaborn",
+        "description": "seaborn",
+        "detail": "seaborn",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "GridSearchCV",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "StratifiedKFold",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "cross_val_score",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "StandardScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "LogisticRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "DecisionTreeClassifier",
+        "importPath": "sklearn.tree",
+        "description": "sklearn.tree",
+        "isExtraImport": true,
+        "detail": "sklearn.tree",
+        "documentation": {}
+    },
+    {
+        "label": "RandomForestClassifier",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "GradientBoostingClassifier",
+        "importPath": "sklearn.ensemble",
+        "description": "sklearn.ensemble",
+        "isExtraImport": true,
+        "detail": "sklearn.ensemble",
+        "documentation": {}
+    },
+    {
+        "label": "accuracy_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "precision_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "recall_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "f1_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "roc_auc_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "confusion_matrix",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "classification_report",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "roc_curve",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "ConfusionMatrixDisplay",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "precision_recall_curve",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "joblib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "joblib",
+        "description": "joblib",
+        "detail": "joblib",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len('Scripts') - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "base = bin_dir[: -len('Scripts') - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = '' or os.path.basename(base)\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in '..\\\\Lib\\\\site-packages'.split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path.decode(\"utf-8\") if '' else path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".env.Scripts.activate_this",
+        "description": ".env.Scripts.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".env.Scripts.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "generate_credit_dataset",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def generate_credit_dataset(n: int = N_SAMPLES) -> pd.DataFrame:\n    \"\"\"\n    Generate a balanced, realistic credit dataset.\n    Target: ~50% creditworthy, ~50% not creditworthy.\n    Strong feature-label relationships so models can learn well.\n    \"\"\"\n    print(\"\\n📦  Generating synthetic credit dataset ...\")\n    # ── Generate CREDITWORTHY applicants (class = 1) ────────────\n    n_pos = n // 2\n    pos = {",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "exploratory_analysis",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def exploratory_analysis(df: pd.DataFrame):\n    print(\"\\n📊  Running Exploratory Data Analysis ...\")\n    fig = plt.figure(figsize=(20, 14), facecolor=COLORS[\"bg\"])\n    fig.suptitle(\"Credit Scoring Model — Exploratory Data Analysis\",\n                 fontsize=18, fontweight=\"bold\", y=0.98)\n    gs = fig.add_gridspec(2, 3, hspace=0.40, wspace=0.35)\n    axes = [fig.add_subplot(gs[r, c]) for r in range(2) for c in range(3)]\n    for ax in axes:\n        ax.set_facecolor(COLORS[\"bg\"])\n    # ── 3a. Class distribution (pie) ──────────────────────────",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "preprocess",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def preprocess(df: pd.DataFrame):\n    print(\"\\n🔧  Preprocessing & Feature Engineering ...\")\n    df = df.copy()\n    # ── 4a. Feature engineering ─────────────────────────────────\n    df[\"loan_to_income\"]         = df[\"loan_amount\"] / (df[\"income\"] + 1)\n    df[\"savings_to_income\"]      = df[\"savings_balance\"] / (df[\"income\"] + 1)\n    df[\"monthly_payment\"]        = df[\"loan_amount\"] / (df[\"loan_tenure\"] + 1)\n    df[\"payment_to_monthly_inc\"] = df[\"monthly_payment\"] / (df[\"income\"] / 12 + 1)\n    df[\"risk_index\"]             = (\n        df[\"num_late_payments\"] * 0.35",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "split_and_balance",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def split_and_balance(X, y):\n    X_train, X_test, y_train, y_test = train_test_split(\n        X, y, test_size=TEST_SIZE, random_state=RANDOM_STATE, stratify=y\n    )\n    print(f\"\\n🔀  Train / Test Split\")\n    print(f\"   Train : {len(X_train):,}  |  Test : {len(X_test):,}\")\n    print(f\"   Train class balance before SMOTE : \"\n          f\"{dict(y_train.value_counts().sort_index())}\")\n    if SMOTE_AVAILABLE:\n        sm = SMOTE(random_state=RANDOM_STATE, k_neighbors=5)",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "build_models",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def build_models():\n    cw = \"balanced\"\n    models = {\n        \"Logistic Regression\": Pipeline([\n            (\"scaler\", StandardScaler()),\n            (\"clf\", LogisticRegression(\n                max_iter=2000, random_state=RANDOM_STATE,\n                class_weight=cw, C=0.5\n            ))\n        ]),",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "find_best_threshold",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def find_best_threshold(y_true, y_prob):\n    \"\"\"Find threshold that maximises F1-Score.\"\"\"\n    thresholds = np.arange(0.10, 0.91, 0.01)\n    best_thresh, best_f1 = 0.5, 0.0\n    for t in thresholds:\n        f1 = f1_score(y_true, (y_prob >= t).astype(int), zero_division=0)\n        if f1 > best_f1:\n            best_f1    = f1\n            best_thresh = t\n    return round(float(best_thresh), 2), round(float(best_f1), 4)",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "evaluate_model",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def evaluate_model(name, model, X_train, X_test, y_train, y_test):\n    model.fit(X_train, y_train)\n    y_prob = model.predict_proba(X_test)[:, 1]\n    best_thresh, _ = find_best_threshold(y_test, y_prob)\n    y_pred = (y_prob >= best_thresh).astype(int)\n    metrics = {\n        \"Model\"     : name,\n        \"Accuracy\"  : accuracy_score(y_test, y_pred),\n        \"Precision\" : precision_score(y_test, y_pred, zero_division=0),\n        \"Recall\"    : recall_score(y_test, y_pred, zero_division=0),",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "train_all_models",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def train_all_models(models, X_train, X_test, y_train, y_test):\n    print(\"\\n🤖  Training & Evaluating Models ...\")\n    results, trained, predictions = [], {}, {}\n    for name, model in models.items():\n        print(f\"   Training {name} ...\", end=\"\", flush=True)\n        metrics, fitted, y_pred, y_prob = evaluate_model(\n            name, model, X_train, X_test, y_train, y_test\n        )\n        results.append(metrics)\n        trained[name]     = fitted",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "plot_model_comparison",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def plot_model_comparison(results_df: pd.DataFrame):\n    metrics   = [\"Accuracy\", \"Precision\", \"Recall\", \"F1-Score\", \"ROC-AUC\"]\n    n_models  = len(results_df)\n    n_metrics = len(metrics)\n    x         = np.arange(n_models)\n    width     = 0.14\n    colors    = [COLORS[\"blue\"], COLORS[\"green\"], COLORS[\"orange\"],\n                 COLORS[\"red\"], COLORS[\"purple\"]]\n    fig, ax = plt.subplots(figsize=(15, 7), facecolor=COLORS[\"bg\"])\n    ax.set_facecolor(COLORS[\"bg\"])",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "plot_roc_curves",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def plot_roc_curves(trained, predictions, y_test):\n    fig, ax = plt.subplots(figsize=(9, 7), facecolor=COLORS[\"bg\"])\n    ax.set_facecolor(COLORS[\"bg\"])\n    for (name, _), color in zip(trained.items(), MODEL_COLORS):\n        _, y_prob = predictions[name]\n        fpr, tpr, _ = roc_curve(y_test, y_prob)\n        auc = roc_auc_score(y_test, y_prob)\n        ax.plot(fpr, tpr, lw=2.5, color=color, label=f\"{name}  (AUC = {auc:.4f})\")\n    ax.fill_between([0, 1], [0, 1], alpha=0.07, color=\"gray\")\n    ax.plot([0, 1], [0, 1], \"k--\", lw=1.2, label=\"Random Classifier (AUC = 0.50)\")",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "plot_precision_recall",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def plot_precision_recall(trained, predictions, y_test):\n    fig, ax = plt.subplots(figsize=(9, 7), facecolor=COLORS[\"bg\"])\n    ax.set_facecolor(COLORS[\"bg\"])\n    for (name, _), color in zip(trained.items(), MODEL_COLORS):\n        _, y_prob = predictions[name]\n        prec, rec, _ = precision_recall_curve(y_test, y_prob)\n        ax.plot(rec, prec, lw=2.5, color=color, label=name)\n    ax.set_xlabel(\"Recall\",    fontsize=12)\n    ax.set_ylabel(\"Precision\", fontsize=12)\n    ax.set_title(\"Precision-Recall Curves — All Models\",",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "plot_confusion_matrices",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def plot_confusion_matrices(trained, predictions, y_test):\n    n     = len(trained)\n    fig, axes = plt.subplots(1, n, figsize=(5 * n, 5), facecolor=COLORS[\"bg\"])\n    if n == 1:\n        axes = [axes]\n    for ax, (name, _) in zip(axes, trained.items()):\n        y_pred, _ = predictions[name]\n        cm   = confusion_matrix(y_test, y_pred)\n        disp = ConfusionMatrixDisplay(cm, display_labels=[\"Not\\nCreditworthy\", \"Creditworthy\"])\n        disp.plot(ax=ax, cmap=\"Blues\", colorbar=False)",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "plot_feature_importance",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def plot_feature_importance(model, feature_names, model_name):\n    try:\n        clf = model.named_steps[\"clf\"] if hasattr(model, \"named_steps\") else model\n        importances = pd.Series(clf.feature_importances_, index=feature_names).nlargest(20)\n        fig, ax = plt.subplots(figsize=(11, 8), facecolor=COLORS[\"bg\"])\n        ax.set_facecolor(COLORS[\"bg\"])\n        importances.sort_values().plot(\n            kind=\"barh\", ax=ax, color=COLORS[\"blue\"], edgecolor=\"white\", alpha=0.85\n        )\n        # Colour top-5 differently",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "plot_threshold_analysis",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def plot_threshold_analysis(best_name, predictions, y_test):\n    _, y_prob = predictions[best_name]\n    thresholds = np.arange(0.05, 0.96, 0.01)\n    f1s, precs, recs = [], [], []\n    for t in thresholds:\n        pred = (y_prob >= t).astype(int)\n        f1s.append(f1_score(y_test, pred, zero_division=0))\n        precs.append(precision_score(y_test, pred, zero_division=0))\n        recs.append(recall_score(y_test, pred, zero_division=0))\n    best_t = thresholds[np.argmax(f1s)]",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "tune_best_model",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def tune_best_model(X_train, y_train):\n    print(\"\\n🔬  Hyperparameter Tuning — Random Forest (GridSearchCV, 5-fold) ...\")\n    param_grid = {\n        \"n_estimators\"    : [200, 300],\n        \"max_depth\"       : [10, 15, 20],\n        \"min_samples_leaf\": [5, 10],\n        \"max_features\"    : [\"sqrt\"],\n        \"class_weight\"    : [\"balanced\"],\n    }\n    cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=RANDOM_STATE)",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "cross_validate_model",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def cross_validate_model(model, X, y):\n    print(\"\\n📐  5-Fold Stratified Cross-Validation (full dataset) ...\")\n    cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=RANDOM_STATE)\n    for metric in [\"accuracy\", \"f1\", \"roc_auc\", \"precision\", \"recall\"]:\n        scores = cross_val_score(model, X, y, cv=cv, scoring=metric, n_jobs=-1)\n        bar    = \"█\" * int(scores.mean() * 20)\n        print(f\"   {metric:12s}: {scores.mean():.4f} +/- {scores.std():.4f}  {bar}\")\n# ─────────────────────────────────────────────────────────────\n# 12. RESULTS TABLE\n# ─────────────────────────────────────────────────────────────",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "print_and_save_results",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def print_and_save_results(results_df: pd.DataFrame):\n    path = OUTPUT_DIR / \"model_results.csv\"\n    results_df.to_csv(path, float_format=\"%.4f\")\n    display_cols = [\"Accuracy\", \"Precision\", \"Recall\", \"F1-Score\", \"ROC-AUC\"]\n    df_display   = results_df[display_cols].copy()\n    print(\"\\n\" + \"=\" * 68)\n    print(\"  📋  FINAL MODEL PERFORMANCE SUMMARY\")\n    print(\"=\" * 68)\n    print(df_display.round(4).to_string())\n    print(\"=\" * 68)",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "demo_predictions",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def demo_predictions(model, feature_names, threshold=0.50):\n    print(\"\\n🔮  Demo Predictions — Sample Applicants\")\n    print(\"-\" * 68)\n    applicants = [\n        {\n            \"name\": \"Alice (Good Profile)\",\n            \"data\": {\n                \"age\": 35, \"income\": 90_000, \"loan_amount\": 20_000,\n                \"loan_tenure\": 36, \"num_credit_lines\": 5,\n                \"num_late_payments\": 0, \"debt_to_income_ratio\": 0.20,",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "def main():\n    print(\"=\" * 68)\n    print(\"  🏦  CREDIT SCORING MODEL — CodeAlpha ML Internship  v2.0\")\n    print(\"=\" * 68)\n    # Step 1: Generate data\n    df = generate_credit_dataset()\n    df.to_csv(OUTPUT_DIR / \"credit_dataset.csv\", index=False)\n    print(f\"   Dataset saved → outputs/credit_dataset.csv\")\n    # Step 2: EDA\n    exploratory_analysis(df)",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "RANDOM_STATE",
+        "kind": 5,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "RANDOM_STATE = 42\nTEST_SIZE    = 0.20\nN_SAMPLES    = 10_000\nOUTPUT_DIR   = Path(\"outputs\")\nOUTPUT_DIR.mkdir(exist_ok=True)\nnp.random.seed(RANDOM_STATE)\nplt.style.use(\"seaborn-v0_8-whitegrid\")\nCOLORS = {\n    \"blue\"  : \"#2980b9\",\n    \"green\" : \"#27ae60\",",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "COLORS",
+        "kind": 5,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "COLORS = {\n    \"blue\"  : \"#2980b9\",\n    \"green\" : \"#27ae60\",\n    \"red\"   : \"#e74c3c\",\n    \"orange\": \"#e67e22\",\n    \"purple\": \"#8e44ad\",\n    \"teal\"  : \"#16a085\",\n    \"bg\"    : \"#f8f9fa\",\n}\nMODEL_COLORS = [",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL_COLORS",
+        "kind": 5,
+        "importPath": "task1.credit_scoring_model",
+        "description": "task1.credit_scoring_model",
+        "peekOfCode": "MODEL_COLORS = [\n    COLORS[\"blue\"], COLORS[\"green\"], COLORS[\"red\"],\n    COLORS[\"orange\"], COLORS[\"purple\"]\n]\n# ─────────────────────────────────────────────────────────────\n# 2.  DATA GENERATION  (balanced, realistic)\n# ─────────────────────────────────────────────────────────────\ndef generate_credit_dataset(n: int = N_SAMPLES) -> pd.DataFrame:\n    \"\"\"\n    Generate a balanced, realistic credit dataset.",
+        "detail": "task1.credit_scoring_model",
+        "documentation": {}
+    }
+]
